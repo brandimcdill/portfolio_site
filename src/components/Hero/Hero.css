@@ -3,7 +3,7 @@
   max-width: 850px;
 }
 .hero-tagline {
-  font-size: 0.9rem;
+  font-size: 1rem;
   text-transform: uppercase;
   letter-spacing: 2px;
   color: var(--accent-pink);

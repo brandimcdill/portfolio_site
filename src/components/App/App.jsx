@@ -6,6 +6,7 @@ import About from "../About/About";
 import Work from "../Work/Work";
 import Showroom from "../Showroom/Showroom";
 import ContactPortal from "../Contact/Contact";
+import ValaCodeServices from "../Services/ValaCodeServices";
 
 export default function App() {
   return (
@@ -14,7 +15,8 @@ export default function App() {
       <Hero />
       <About />
       <Work />
-      <Showroom />
+      {/* <Showroom /> */}
+      <ValaCodeServices />
       <ContactPortal />
     </div>
   );

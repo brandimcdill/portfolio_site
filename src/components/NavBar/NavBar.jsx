@@ -10,7 +10,8 @@ export default function Navigation() {
       <div className="nav-links">
         <a href="#about">About</a>
         <a href="#work">Work</a>
-        <a href="#content">Content</a>
+        {/* <a href="#content">Content</a> */}
+        <a href="#valacode">Services</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>

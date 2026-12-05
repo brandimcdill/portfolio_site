@@ -1,0 +1,215 @@
+.valacode-section {
+  padding: 5rem 1.5rem;
+  background-color: var(--bg-dark);
+  color: var(--text-cream);
+  font-family: var(--font-sans);
+}
+
+.valacode-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.valacode-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 3.5rem auto;
+}
+
+.valacode-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.valacode-logo-svg {
+  width: 72px;
+  height: 72px;
+  filter: drop-shadow(0 0 16px rgba(255, 0, 127, 0.35));
+  flex-shrink: 0;
+}
+
+.valacode-wordmark-group {
+  display: inline-flex;
+  flex-direction: column;
+  width: max-content;
+  line-height: 1;
+}
+
+.valacode-wordmark {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  font-weight: 600;
+  color: var(--text-white);
+  letter-spacing: 0.02em;
+}
+
+.valacode-wordmark-sub {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent-pink);
+  margin-top: 0.4rem;
+}
+
+.valacode-header h2 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--text-white);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.valacode-subtitle {
+  color: var(--text-cream);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.valacode-proof-banner {
+  background-color: rgba(255, 0, 127, 0.08);
+  border-left: 3px solid var(--accent-pink);
+  padding: 1rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--text-cream);
+}
+
+.valacode-proof-banner strong {
+  color: var(--text-white);
+}
+
+.valacode-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.valacode-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 2.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.valacode-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-pink);
+}
+
+.valacode-card--featured {
+  border: 1px solid var(--accent-pink);
+  box-shadow: 0 12px 30px -10px rgba(255, 0, 127, 0.2);
+}
+
+.valacode-tier {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-pink);
+  margin-bottom: 0.6rem;
+}
+
+.valacode-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  color: var(--text-white);
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.valacode-price {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: var(--text-white);
+  margin-bottom: 0.25rem;
+}
+
+.valacode-timeline {
+  font-size: 0.85rem;
+  color: var(--text-cream);
+  opacity: 0.8;
+  margin-bottom: 1.25rem;
+}
+
+.valacode-desc {
+  font-size: 0.95rem;
+  color: var(--text-cream);
+  line-height: 1.55;
+  margin-bottom: 1.5rem;
+}
+
+.valacode-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  flex-grow: 1;
+}
+
+.valacode-features li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--text-cream);
+}
+
+.valacode-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent-pink);
+  font-weight: 700;
+}
+
+.valacode-btn {
+  display: block;
+  text-align: center;
+  padding: 0.9rem 1.25rem;
+  background-color: var(--accent-pink);
+  color: var(--text-white);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border-radius: 8px;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.valacode-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.valacode-addon {
+  margin-top: 2.5rem;
+  text-align: center;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--bg-card);
+  border: 1px dashed var(--border-subtle);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: var(--text-cream);
+}
+
+.valacode-addon strong {
+  color: var(--text-white);
+}

@@ -3,7 +3,7 @@
   padding: 6rem 0;
 }
 .section-label {
-  font-size: 0.85rem;
+  font-size: 1rem;
   letter-spacing: 2px;
   margin-bottom: 3rem;
   color: var(--accent-pink);
@@ -33,14 +33,16 @@
   line-height: 1.6;
   margin-bottom: 1.5rem;
   color: #a49a88;
+  margin-left: 0.7rem;
 }
 .item-tags span {
   display: inline-block;
   border: 1px solid var(--border-subtle);
   font-size: 0.75rem;
-  padding: 0.3rem 0.7rem;
+  padding: 0.5rem 0.7rem;
   margin-right: 0.5rem;
   border-radius: 20px;
+  text-wrap: wrap;
 }
 
 @media screen and (max-width: 728px) {

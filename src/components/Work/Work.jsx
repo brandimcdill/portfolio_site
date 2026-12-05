@@ -28,7 +28,7 @@ export default function Work() {
 
   return (
     <section id="work" className="work-archive">
-      <h2 className="section-label">// SELECTED_WORK</h2>
+      <h2 className="section-label">SELECTED WORK · CASE STUDIES</h2>
       <div className="archive-list">
         {projects.map((project) => (
           <article className="archive-item" key={project.id}>
